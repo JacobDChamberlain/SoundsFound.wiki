@@ -1,6 +1,6 @@
 # [soundsfound] Features:
 
-### Songs (CRUD - Required)
+### Songs (Required)
 
 ### Playlists
 
@@ -8,7 +8,7 @@
 
 ### Comments
 
-## (Bonus)
+## (Bonus):
 
 ### User Profiles
 
