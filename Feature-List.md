@@ -27,5 +27,10 @@
 ## (Bonus):
 
 ### User Profiles
+* upon signup & redirect, or login, a user profile page is created for each user (CREATE) (demo user has one, too)
+* anyone who visits can view user profile page (READ)
+* logged-in users can edit their user profile page (UPDATE)
+* logged-in users can delete their account (DELETE)
 
 ### AWS Upload
+if (AWS Upload === 'giving the users ability to upload their own audio files') return true;
