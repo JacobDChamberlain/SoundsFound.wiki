@@ -13,6 +13,8 @@
 * logged-in users can delete their created playlists (DELETE)
 ( * NOTE - no cascade delete; playlists are optional and should NOT delete all uploaded songs in the playlist upon the playlist's deletion * )
 
+## not trying to drown/defer so let's consider these below optional for now:
+
 ### Likes
 * logged-in users can like songs (CREATE)
 * anyone who visits can view likes on songs (READ)
