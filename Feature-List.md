@@ -7,7 +7,11 @@
 * logged-in users can delete their uploaded songs (DELETE)
 
 ### Playlists
-*
+* logged-in users can create playlists to group songs together (CREATE)
+* anyone who visits can peruse the playlists created by users (READ)
+* logged-in users can edit their created playlists (UPDATE)
+* logged-in users can delete their created playlists (DELETE)
+(NOTE - no cascade delete; playlists are optional and should NOT delete all uploaded songs in the playlist upon the playlist's deletion)
 
 ### Likes
 
